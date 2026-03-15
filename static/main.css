@@ -33,3 +33,24 @@ a:link {
 a:visited {
     color: #0078d4;
 }
+
+.customer-table {
+    width: min(900px, 90%);
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #2a2a2a;
+}
+
+.customer-table th,
+.customer-table td {
+    border: 1px solid #444;
+    padding: 10px;
+}
+
+.customer-table th {
+    background-color: #333;
+}
+
+.customer-table tbody tr:nth-child(even) {
+    background-color: #252525;
+}

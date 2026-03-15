@@ -9,6 +9,29 @@
 
 <section>
     <p>This will be the Read page, to view the contents of the database.</p>
+    <h3>Customer Entries</h3>
+    {% if customer_entries %}
+        <table class="customer-table">
+            <thead>
+                <tr>
+                    {% for column_name in column_names %}
+                        <th>{{ column_name }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for customer in customer_entries %}
+                    <tr>
+                        {% for value in customer %}
+                            <td>{{ value }}</td>
+                        {% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>No customer entries found.</p>
+    {% endif %}
 </section>
 
 {% endblock %}
