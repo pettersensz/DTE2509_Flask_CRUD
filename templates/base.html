@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DTE2509 Oblig 4 Flask App</title>
+        <link rel="stylesheet", type="text/css" href="static/main.css"/>
+    </head>
+    <body>
+        <div class="top_banner">
+            <hr>
+            <header>
+                <h1>Welcome to the Basic Flask CRUD Application!</h1>
+            </header>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('index') }}">Home</a></li>
+                    <li><a href="{{ url_for('read') }}">Read</a></li>
+                </ul>
+            </nav>
+            <hr>
+        </div>
+        {% block content %}
+        
+        {% endblock %}
+        <footer>
+            <p>Sigmund Z. Pettersen 2026</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+body {
+    background-color: #1f1f1f;
+    text-align: center;
+    color: #d0d0d0;
+    font-family: Shanti, sans-serif;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 20px;
+}
+
+.top_banner {
+    background-color: #cccccc33;
+    font-weight: bold;
+    font-size: large;
+}
+
+a:link {
+    color: #0078d4;
+}
+
+a:visited {
+    color: #0078d4;
+}
